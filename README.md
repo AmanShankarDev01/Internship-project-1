@@ -1,2 +1,2 @@
 # house-price-prediction
-Full-stack internship project web app built with HTML, CSS3, JavaScript, Node.js, Express &amp; MongoDB. Includes Swagger API documentation, Docker containerization, and Netlify deployment for internship portfolio.
+A Machine Learning project that predicts house prices based on property features such as area, location, number of bedrooms, and bathrooms. Built using Python, Pandas, Scikit-learn, and regression algorithms, with data preprocessing, visualization, model training, and performance evaluation.
